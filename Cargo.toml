@@ -1,0 +1,28 @@
+[package]
+name = "siftvulkan"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Memory-safe, ergonomic, zero-dependency, security-hardened Vulkan 1.0-1.3 frontend for Rust"
+readme = "README.md"
+authors = ["omrcooking"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/omrcooking/siftvulkan"
+homepage = "https://github.com/omrcooking/siftvulkan"
+documentation = "https://docs.rs/siftvulkan"
+keywords = ["vulkan", "graphics", "gpu", "rendering", "compute"]
+categories = ["graphics", "rendering::graphics-api", "api-bindings"]
+
+[dependencies]
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "forbid"
+missing_docs = "warn"
+missing_debug_implementations = "warn"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+unimplemented = "deny"
+todo = "deny"
